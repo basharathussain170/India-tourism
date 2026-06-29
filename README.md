@@ -7,14 +7,14 @@ A modern, fully-featured tourism website for exploring incredible destinations a
 ![Node.js](https://img.shields.io/badge/Node.js-16+-green)
 ![MongoDB](https://img.shields.io/badge/MongoDB-5.0+-green)
 
-## ✨ Features
+## Features
 
-### 🎭 User Roles
+###  User Roles
 - **Guest**: Browse tourist places without authentication
 - **Normal User**: Like, comment, favorite places, view profile
 - **Host**: All user features + add/edit/delete own tourist places
 
-### 🏛️ Core Features
+###  Core Features
 - ✅ Beautiful animated home page with India map background
 - ✅ Dynamic background change based on state filter
 - ✅ Advanced search and filtering (by state, district, name)
@@ -28,7 +28,7 @@ A modern, fully-featured tourism website for exploring incredible destinations a
 - ✅ Smooth animations with Framer Motion
 - ✅ Fully responsive design
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React 18
@@ -46,7 +46,7 @@ A modern, fully-featured tourism website for exploring incredible destinations a
 - Bcrypt
 - CORS
 
-## 📦 Installation
+##  Installation
 
 ### Prerequisites
 - Node.js v16 or higher
@@ -110,7 +110,7 @@ npm run dev
 
 Frontend will run on `http://localhost:3000`
 
-## 🧪 Sample Login Credentials
+##  Sample Login Credentials
 
 After seeding the database, use these credentials:
 
